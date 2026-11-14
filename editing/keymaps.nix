@@ -23,7 +23,7 @@ in {
       (mkNBind "<M-w>" ":bdelete<CR>" "Close buffer")
       (mkNBind "<leader>nn" "<cmd>:enew<CR>" "New buffer")
       (mkNBind "<tab>" "<cmd>:bnext<CR>" "Move to next buffer")
-      (mkNBind "<S-tab>" "<cmd>:previous<CR>" "Move to previous buffer")
+      (mkNBind "<S-tab>" "<cmd>:bprevious<CR>" "Move to previous buffer")
       # Save/Quit
       (mkAllBind "<C-s>" "<cmd>write<cr>" "Write buffer")
       # Close Buffer

@@ -26,8 +26,6 @@ in {
                   dir_cache = "yes",
                   dcache_timeout = 300,
                   dcache_max_size = 10000,
-                  control_persist = "10m",
-                  socket_dir = vim.fn.expand("$HOME/.ssh/sockets"),
                 },
                 mounts = {
                   base_dir = vim.fn.expand("$HOME") .. "/Dev/vfs",
@@ -41,7 +39,7 @@ in {
                   },
                   on_mount = {
                     auto_change_to_dir = true,
-                    auto_run = "find",
+                    auto_run = "none",
                   },
                 },
                 ui = {

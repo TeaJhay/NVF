@@ -18,6 +18,8 @@
       formatting.command = ["alejandra"];
     };
     luaConfigRC.nixd-dynamic = ''
+      vim.cmd([[set runtimepath+=.nvim]])
+
       -- All flake refs recorded in the user's nix profile (live refs, local ones first)
       local function profile_refs()
         local f = io.open(vim.fn.expand("~/.nix-profile/manifest.json"), "r")
@@ -79,6 +81,14 @@
       end
 
       vim.lsp.config("nixd", {
+        cmd = { "nixd" },
+        filetypes = { "nix" },
+        root_markers = { "flake.nix", ".tack", "flake.lock" },
+        settings = {
+          nixd = {
+            formatting = { command = { "alejandra" } },
+          },
+        },
         on_init = function(client)
           local root = flake_root(client)
           local host = vim.fn.hostname()
@@ -110,6 +120,15 @@
 
           client.settings = vim.tbl_deep_extend("force", client.settings or {}, { nixd = settings })
           client:notify("workspace/didChangeConfiguration", { settings = client.settings })
+        end,
+      })
+      vim.lsp.enable("nixd")
+
+      -- auto-format = true
+      vim.api.nvim_create_autocmd("BufWritePre", {
+        pattern = "*.nix",
+        callback = function(args)
+          vim.lsp.buf.format({ bufnr = args.buf, name = "nixd", timeout_ms = 3000 })
         end,
       })
     '';
