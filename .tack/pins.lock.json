@@ -15,17 +15,27 @@
     "type": "github",
     "owner": "t-b-t-nchos",
     "repo": "aquavium.nvim",
-    "rev": "ff76f104f00fdbbe7885398ea13a3baac0cd96a0",
-    "narHash": "sha256-Rja21BGCb3+4kYQLJc4xJIjulBYNsXpX9XTdNJtl/G0=",
-    "lastModified": 1791283648
+    "rev": "07f79f2eaf2167baec4c794ffa375faad715b8b2",
+    "narHash": "sha256-VMvNhjMZnmqi9IocvHsq9/+mYWVrCncxWm1vqgx90Xg=",
+    "lastModified": 1796995591,
+    "archive": {
+      "hash": "sha256-lf0x+H58RlPYRFV4iBM45LUhQ2dUXEATyGRHJAiiZdw=",
+      "outHash": "sha256-vr1J5tzN2xe+v0rfTZDLYn6LzIVP9xLPjUIr66d5nJU="
+    },
+    "public": true
   },
   "jj.nvim": {
     "type": "github",
     "owner": "NicolasGB",
     "repo": "jj.nvim",
-    "rev": "79be2ec0c8ba79d3e24184fc31d611245528fc67",
-    "narHash": "sha256-L6hqSBgyeLUytJ8NfXgNQJ/7SK0IXpswlYMcWa4qepo=",
-    "lastModified": 1793466137
+    "rev": "a3ca5ee11c36ac81794e9e8480309b139bd75113",
+    "narHash": "sha256-WmcZhya/jcnFkvl0PINbnysTiuFGsjBlVYHSayNDyv8=",
+    "lastModified": 1795714276,
+    "archive": {
+      "hash": "sha256-bBaT9R4KRgkTJf/PbnJYP2wrr9tGC3l9SQLwmLUepjE=",
+      "outHash": "sha256-J5LQAEOY2Iax7WSm3AqODpey0Vtj/8Pmcu6w4ntG1Qc="
+    },
+    "public": true
   },
   "matugen.nvim": {
     "type": "github",
@@ -39,36 +49,39 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nixd",
-    "rev": "47d603c736a2fd3a424ddf38020df5dcc8aea696",
-    "narHash": "sha256-7Or+JZCkzmGaXESxQV+pXHhyPzpUselYv2Gk1xqWrRo=",
-    "lastModified": 1793434408
+    "rev": "a9631f57e421f14918b74fc811d630f466cb276c",
+    "narHash": "sha256-DE7YWX7/kOZwztsQWs8heWYkjD67fb+rLXk92SB2byk=",
+    "lastModified": 1796522506,
+    "public": true
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1109744.4fe25e12eb9f/nixexprs.tar.xz?rev=4fe25e12eb9f4c744966dd3de5a05246cf098601&lastModified=1793977579",
-    "rev": "4fe25e12eb9f4c744966dd3de5a05246cf098601",
-    "narHash": "sha256-4/Yzr1fWTh/zBAR1tR84ZQ1Zhmor8AXwgD4AS7sPn60=",
-    "lastModified": 1793977579
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1139721.aa994752b268/nixexprs.tar.xz?lastModified=1796878850&rev=aa994752b26810444f71141fd14eb427c0748824",
+    "rev": "aa994752b26810444f71141fd14eb427c0748824",
+    "narHash": "sha256-qDlAwzbyYrbYm/PIKYPlpLKOV+fi2da5fuK0QT/69SM=",
+    "lastModified": 1796878850
   },
   "nvf": {
     "type": "github",
     "owner": "notashelf",
     "repo": "nvf",
-    "rev": "d36cd373c5636f9a97c228ffaaec857383d88cbc",
-    "narHash": "sha256-K1rzAlksFZWJ0JQfB9kIEFIp9N+pzZs9881Va5LmytY=",
-    "lastModified": 1794049908
+    "rev": "d12579292f2e25b0ba79a6eba3affb2908f27452",
+    "narHash": "sha256-Y99rNhgGBN58JDW/8FNzTKUqvN5pKpHbyJQJMyA3f1Y=",
+    "lastModified": 1796960008,
+    "public": true
   },
   "oasis.nvim": {
     "type": "github",
     "owner": "uhs-robert",
     "repo": "oasis.nvim",
-    "rev": "171689960eeec9f3ad1e8686a20f6db780a6c72c",
-    "narHash": "sha256-zE+OndGbp7kyiAA5GnG+EcRL8SynM7YF/0XnqP3ngok=",
-    "lastModified": 1793902617,
+    "rev": "7d9f71beb4ec1946ea8f991bc721a155372a11be",
+    "narHash": "sha256-QhSV8feLW+aIO2+dI1DiNLAV6erYpY65E3CDQm9LWmc=",
+    "lastModified": 1795055642,
     "archive": {
-      "hash": "sha256-Nuy60xMp1vt/lZKFdUs21UkaJ1CrXtTT/dcamSgtUlU=",
-      "outHash": "sha256-7Dy7dgoHIJdqpgIJypOPJoT8CpElxEmJVDs+OoG8YDo="
-    }
+      "hash": "sha256-xgnNsCmxIa8HlY61Tuq4kc3tq8A9KTBhFPGUXcqHQeY=",
+      "outHash": "sha256-t/8swomGtWPiy6RVLVNJXMU2oKxnhGZ0c5W4pQ6Lf08="
+    },
+    "public": true
   },
   "plenary.nvim": {
     "type": "github",
@@ -90,8 +103,13 @@
     "type": "github",
     "owner": "uhs-robert",
     "repo": "sshfs.nvim",
-    "rev": "a4c61a8b49639dbd37d0c272e0f93a5ffe85e81d",
-    "narHash": "sha256-DxV1nVB+OqpFOFAn8MtH4pJc6TCboSD5cQnK+oz9d6g=",
-    "lastModified": 1793644527
+    "rev": "817036e6f8c91d838685c569e0e3590ed5fb5472",
+    "narHash": "sha256-KeESfPmpN5Kus0jkSp7uOeeQlbb83CDMxaalviDRJzg=",
+    "lastModified": 1795055555,
+    "archive": {
+      "hash": "sha256-JvUjr2BzIfB7rhhFM4m8SGwqHO6Q76vEBSgQ0Vr7Fvw=",
+      "outHash": "sha256-mcSF7k/D8Jt2Cf9QC3JOp/oISmUbyQKG1H/cz/aDy/g="
+    },
+    "public": true
   }
 }

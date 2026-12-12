@@ -1,6 +1,8 @@
-{pkgs, ...}: {
+{pkgs, ...}: let
+  inputs = import ../.tack;
+in {
   vim = {
-    extraPackages = [pkgs.alejandra];
+    extraPackages = [pkgs.alejandra inputs.nixd.packages.${pkgs.stdenv.hostPlatform.system}.nixd];
     languages.nix = {
       enable = true;
       extraDiagnostics = {
