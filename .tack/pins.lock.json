@@ -49,9 +49,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nixd",
-    "rev": "a9631f57e421f14918b74fc811d630f466cb276c",
-    "narHash": "sha256-DE7YWX7/kOZwztsQWs8heWYkjD67fb+rLXk92SB2byk=",
-    "lastModified": 1796522506,
+    "rev": "5ce3654fb131be2bed7bf95e98a771127ab0fec6",
+    "narHash": "sha256-NH4UnXpCvJCv6pC59M6aQn6eWqYTBX5ZZLR/z1xL3W0=",
+    "lastModified": 1797251803,
     "public": true
   },
   "nixpkgs": {
@@ -65,9 +65,9 @@
     "type": "github",
     "owner": "notashelf",
     "repo": "nvf",
-    "rev": "fc1f3024469d5e476c5f7662c93909d6af794e98",
-    "narHash": "sha256-K4VAJDNUGEFtqrarN0vYoBKJU9Fp058j7nW5qVMdzrY=",
-    "lastModified": 1797187981,
+    "rev": "d9a575fc2465ee278242cc1a426a9bddb46cd66c",
+    "narHash": "sha256-3Dmidua2s9TIK3s3KPqgClEgpk2yxJX/3nDbtM+xq3o=",
+    "lastModified": 1797273963,
     "public": true
   },
   "oasis.nvim": {
