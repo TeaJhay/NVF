@@ -28,12 +28,12 @@
     "type": "github",
     "owner": "NicolasGB",
     "repo": "jj.nvim",
-    "rev": "345df04b77344d642cd14b4724d0ca03c5115abc",
-    "narHash": "sha256-lAK72DvXKrLu2PImNel6NJ+dr2a7hYi6NQfo5d/zfe0=",
-    "lastModified": 1797191528,
+    "rev": "93841ffbac23ac26fb6a6abb85a7666ee3c5bf8f",
+    "narHash": "sha256-LA7BwSoek05qBGOro4vUtJ6jWNff3vDyUNyEO8uT2Sk=",
+    "lastModified": 1797609834,
     "archive": {
-      "hash": "sha256-V6VOVFK6N9/47N/qsVXLflxZECinAIOg+5kPBH2dGJk=",
-      "outHash": "sha256-nOPb+C058HjqaE0C3oxZ0bdHodqhN4QnMvvh2fnoP6c="
+      "hash": "sha256-Pnj9coJoZKoTWX1bHz5X45ArUCoPcD07iefmYDGOLiQ=",
+      "outHash": "sha256-Ugq1hxKno1bKXtfYOWEbeVFxSvVAAvRDixSyH8BkftI="
     },
     "public": true
   },
@@ -65,9 +65,9 @@
     "type": "github",
     "owner": "notashelf",
     "repo": "nvf",
-    "rev": "d9a575fc2465ee278242cc1a426a9bddb46cd66c",
-    "narHash": "sha256-3Dmidua2s9TIK3s3KPqgClEgpk2yxJX/3nDbtM+xq3o=",
-    "lastModified": 1797273963,
+    "rev": "4c963ff4b6daef0ea57fe6a2e10ebc9e5b07e9d6",
+    "narHash": "sha256-FLakDeFqDwIC3eVns09p7IZgRsb3RhBaRRDr1aXnC/s=",
+    "lastModified": 1797563930,
     "public": true
   },
   "oasis.nvim": {
