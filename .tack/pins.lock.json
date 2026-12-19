@@ -41,9 +41,14 @@
     "type": "github",
     "owner": "Senal-D-A-Gunaratna",
     "repo": "matugen.nvim",
-    "rev": "8e42f63f9da5013f824a3bef106d4863b844377f",
-    "narHash": "sha256-GcxtY4IFgr5W1/ICquM6gnNQVB6yOQOmicsknwms3/c=",
-    "lastModified": 1793626871
+    "rev": "3801793611fb7b7166894bf0b30f8144d916f1ff",
+    "narHash": "sha256-wtoDqgG0U5FwDQfQPEyzEV0loN411wHi2hIP0OcFbD0=",
+    "lastModified": 1797689310,
+    "archive": {
+      "hash": "sha256-ZFSVXSwXJHMUloRMW7cJzSTcDI/HG+D9g+iAFS7jWeM=",
+      "outHash": "sha256-4MVPyTFB50qeNCaw/IQxMM1dPSN1flRZ0eSEnKg8Rv0="
+    },
+    "public": true
   },
   "nixd": {
     "type": "github",
