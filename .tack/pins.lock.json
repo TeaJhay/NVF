@@ -3,6 +3,7 @@
     "aquavium.nvim": "github:t-b-t-nchos/aquavium.nvim",
     "jj.nvim": "github:NicolasGB/jj.nvim",
     "matugen.nvim": "github:Senal-D-A-Gunaratna/matugen.nvim",
+    "nib": "github:manic-systems/nib",
     "nixd": "github:nix-community/nixd",
     "nixpkgs": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz",
     "nvf": "github:notashelf/nvf",
@@ -48,6 +49,15 @@
       "hash": "sha256-ZFSVXSwXJHMUloRMW7cJzSTcDI/HG+D9g+iAFS7jWeM=",
       "outHash": "sha256-4MVPyTFB50qeNCaw/IQxMM1dPSN1flRZ0eSEnKg8Rv0="
     },
+    "public": true
+  },
+  "nib": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "nib",
+    "rev": "f125d9b480c4eed05818b0d46ac0b846a9c6dccc",
+    "narHash": "sha256-JscPs5MdNpqWLRn67b/zvvhkRn2b5ndTAkOsg6F0l4c=",
+    "lastModified": 1797540559,
     "public": true
   },
   "nixd": {

@@ -34,6 +34,10 @@ group = "Plugins"
 url = "github:nvim-lua/plenary.nvim"
 type = "fetch"
 group = "Plugins"
+[inputs.nib]
+url = "github:manic-systems/nib"
+group = "Plugins"
+
 
 # plugins for themes
 [inputs."matugen.nvim"]

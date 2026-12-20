@@ -1,0 +1,16 @@
+[lint]
+select = ["style", "shellcheck"]
+ignore = ["unused-with"]
+
+[[lint.overrides]]
+paths = ["generated/**"]
+ignore = ["all"]
+
+[format]
+command = "alejandra"
+
+[eval]
+configuration = "./flake.nix"
+
+[hints]
+package-versions = true
