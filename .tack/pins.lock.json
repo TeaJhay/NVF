@@ -28,12 +28,12 @@
     "type": "github",
     "owner": "NicolasGB",
     "repo": "jj.nvim",
-    "rev": "93841ffbac23ac26fb6a6abb85a7666ee3c5bf8f",
-    "narHash": "sha256-LA7BwSoek05qBGOro4vUtJ6jWNff3vDyUNyEO8uT2Sk=",
-    "lastModified": 1797609834,
+    "rev": "e9dc5993fbc98bb784e2f8a4d116396fe0f8dc8a",
+    "narHash": "sha256-N9GYLe7jmwE22zxo9riwUMi/XaT/kJ9pJowTZWLRT/A=",
+    "lastModified": 1797709391,
     "archive": {
-      "hash": "sha256-Pnj9coJoZKoTWX1bHz5X45ArUCoPcD07iefmYDGOLiQ=",
-      "outHash": "sha256-Ugq1hxKno1bKXtfYOWEbeVFxSvVAAvRDixSyH8BkftI="
+      "hash": "sha256-plbj17aEpPF0SvB21NwNZfP9uMXiHggFGTmHXOw/9Ao=",
+      "outHash": "sha256-l9vnsFBT3DOnQA19gNmMDZcDBIAdgsH9wZJIt6AMeBg="
     },
     "public": true
   },
