@@ -2,7 +2,7 @@
   vim = {
     extraPackages = [pkgs.rustc pkgs.cargo pkgs.rustfmt];
     languages.rust = {
-  enable = true;
+      enable = true;
       dap.enable = false;
       lsp.enable = false;
       treesitter.enable = true;
