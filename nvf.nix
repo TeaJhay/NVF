@@ -66,7 +66,7 @@
     };
 
     spellcheck = {
-      enable = lib.mkForce false;
+      enable = lib.modules.mkForce false;
       ignoredFiletypes = [
         "toggleterm"
         "gitcommit"
