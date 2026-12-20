@@ -1,5 +1,5 @@
 # Stick with the main project files for now
-excludes = ["*.lock", ".gitignore", ".envrc", ".tack/**", ".config/**", ".github/**"]
+excludes = [".nvim.lua","*.pdf","*.lock", ".gitignore", ".envrc", ".tack/**", ".config/**", ".github/**"]
 on-unmatched = "warn"
 
 [formatter.nixfmt]
