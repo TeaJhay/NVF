@@ -79,12 +79,12 @@
     "type": "github",
     "owner": "uhs-robert",
     "repo": "oasis.nvim",
-    "rev": "4a43a5172f20417c8c1db26ac87d95c020417172",
-    "narHash": "sha256-dM0mD6P3FJFlui0RPlGDArTecgzEyDkjO2yTGhFz/Ok=",
-    "lastModified": 1797440644,
+    "rev": "e8b0c469659f0913e0d2b2db57e645cc8839274a",
+    "narHash": "sha256-V3xY8kHfQ671URfR4PIbE6afpPc8Pj5JE/fSRU7+iIY=",
+    "lastModified": 1797799163,
     "archive": {
-      "hash": "sha256-Y4ioZ4kcQ9IBq9pQdRT2i6gqjnnelhQhMjiONCKWZic=",
-      "outHash": "sha256-WQ6WqvzhobNxY9RceePnmb5IuQ6NIpjEyTOjt0eelLk="
+      "hash": "sha256-pLTXwZe/V45CbkoP9s1/5i2O2jZE8uXJ8UqVmIXqZ0o=",
+      "outHash": "sha256-FEoV9ob3QuZL1vbK5S6/oqA80NyaSiqIWSWgeZPfRRA="
     },
     "public": true
   },
