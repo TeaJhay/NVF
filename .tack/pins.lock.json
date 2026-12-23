@@ -15,12 +15,12 @@
     "type": "github",
     "owner": "t-b-t-nchos",
     "repo": "aquavium.nvim",
-    "rev": "78f2c2568d96505f25e4f7645c46d38381136f1c",
-    "narHash": "sha256-yPtcP6emp4wLJItBZmcy30QRURxDc94INc1fkQ1OWq8=",
-    "lastModified": 1797953152,
+    "rev": "6c22c05cc658dab54288e71186cbc6a1b37c75df",
+    "narHash": "sha256-53qyO62abwOZ/uP7Gux7Ur8fYYjF/xIoTRzLSpIGCoc=",
+    "lastModified": 1798017516,
     "archive": {
-      "hash": "sha256-5wVJSsK9cXgyLAGg0Ycw4c5HGJbYe0tADp6l/hVlWyo=",
-      "outHash": "sha256-U6WKmGv6O4BfflvTqn+bojq6hBHnE7VbnJqE9yfl+p8="
+      "hash": "sha256-5Jstupjn4HRacWeDJWZqIjnsDl+u+dBRhiAig+tiL04=",
+      "outHash": "sha256-3afkXtNEhSu9hgRwxYNScSG2Vp//UG3Gw3ZjHQdmGsI="
     },
     "public": true
   },
