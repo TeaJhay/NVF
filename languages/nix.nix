@@ -1,8 +1,13 @@
-{pkgs, ...}: let
+{
+  config,
+  pkgs,
+  lib,
+  ...
+}: let
   inputs = import ../.tack;
 in {
   vim = {
-    extraPackages = [pkgs.alejandra inputs.nixd.packages.${pkgs.stdenv.hostPlatform.system}.nixd];
+    extraPackages = [pkgs.alejandra];
     languages.nix = {
       enable = true;
       extraDiagnostics = {
@@ -13,9 +18,22 @@ in {
         enable = true;
         type = ["alejandra" "injected"];
       };
-      lsp.servers = ["nixd"];
+      lsp.enable = false;
+    };
+    lsp.servers.nib = {
+      root_markers = [
+        "flake.nix"
+        "nib.toml"
+        ".git"
+      ];
+      cmd = [
+        (lib.meta.getExe inputs.nib.packages.${pkgs.stdenv.hostPlatform.system}.default)
+        "lsp"
+      ];
+      filetypes = ["nix"];
     };
 
+    /*
     lsp.servers.nixd.settings.nixd = {
       formatting.command = ["alejandra"];
     };
@@ -134,6 +152,7 @@ in {
         end,
       })
     '';
+    */
     ui.smartcolumn.setupOpts.custom_colorcolumn.nix = [
       "110"
     ];

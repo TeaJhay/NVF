@@ -1,0 +1,12 @@
+[lint]
+select = ["style", "shellcheck"]
+
+[[lint.overrides]]
+paths = ["generated/**"]
+ignore = ["all"]
+
+[eval]
+configuration = "nixosConfigurations.nvf"
+
+[hints]
+package-versions = true

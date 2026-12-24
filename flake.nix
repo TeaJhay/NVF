@@ -37,6 +37,7 @@
     lib.assimilate = assimilate;
     # For Config Sampling
     config = mkNvf p.x86_64-linux;
+    nixosConfigurations.nvf = self.config;
     packages = forAllSystems (
       system: let
         pkgs = p.${system};
