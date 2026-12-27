@@ -7,7 +7,10 @@
   inputs = import ../.tack;
 in {
   vim = {
-    extraPackages = [pkgs.alejandra];
+    extraPackages = [
+      pkgs.alejandra
+      inputs.nib.packages.x86_64-linux.default
+    ];
     languages.nix = {
       enable = true;
       extraDiagnostics = {

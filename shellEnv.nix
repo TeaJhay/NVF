@@ -1,6 +1,7 @@
 {
   pkgs ? import <nixpkgs> {},
   extraPkgs ? [],
+  inputs ? import ./.tack,
 }:
 pkgs.buildEnv {
   name = "nvf-shell-tools";
@@ -14,7 +15,7 @@ pkgs.buildEnv {
       deadnix
       statix
       typos
-      nixd
+      inputs.nib.packages.x86_64-linux.default
       alejandra
       rustc
     ]

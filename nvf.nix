@@ -52,6 +52,36 @@
       registers = "unnamedplus";
     };
 
+    luaConfigRC.osc52-ssh = ''
+      vim.api.nvim_create_autocmd("UIEnter", {
+        callback = function()
+          local function copy(lines)
+            local text = table.concat(lines, "\n")
+            local b64 = vim.base64.encode(text)
+            local seq = string.format("\027]52;c;%s\a", b64)
+            local tty = io.open("/dev/tty", "w")
+            if tty then
+              tty:write(seq)
+              tty:flush()
+              tty:close()
+            end
+          end
+
+          vim.g.clipboard = {
+            name = "OSC 52 TTY",
+            copy = {
+              ["+"] = copy,
+              ["*"] = copy,
+            },
+            paste = {
+              ["+"] = function() return { vim.fn.split(vim.fn.getreg(""), "\n"), vim.fn.getregtype("") } end,
+              ["*"] = function() return { vim.fn.split(vim.fn.getreg(""), "\n"), vim.fn.getregtype("") } end,
+            },
+          }
+        end,
+      })
+    '';
+
     utility = {
       outline.aerial-nvim.enable = true;
       mkdir.enable = true;

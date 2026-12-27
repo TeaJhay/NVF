@@ -6,7 +6,7 @@ paths = ["generated/**"]
 ignore = ["all"]
 
 [eval]
-configuration = "nixosConfigurations.nvf"
+configurations = ["nixosConfigurations.nvf"]
 
 [hints]
 package-versions = true
