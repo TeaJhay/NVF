@@ -55,9 +55,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "nib",
-    "rev": "492fc86e35b97e56ec315d0438cad57347887490",
-    "narHash": "sha256-I30sq5kLd+m2/+Ai3bbMkZ3kpd0YnsotUKWfjPetBO8=",
-    "lastModified": 1798115957,
+    "rev": "9d0c986f5d7d4f8943df9d307fe709453611759d",
+    "narHash": "sha256-eyqIrHWf6j3uacTvG+H4qMEK+w+AE1imJaZffVfuagw=",
+    "lastModified": 1798296505,
     "public": true
   },
   "nixd": {
