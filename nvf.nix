@@ -3,7 +3,6 @@
   ];
   vim = {
     # Base Vim settings
-
     options = {
       # Basic
       matchtime = 2; # briefly jump to a matching bracket for 0.2s
@@ -51,35 +50,15 @@
       enable = true;
       registers = "unnamedplus";
     };
-
-    luaConfigRC.osc52-ssh = ''
-      vim.api.nvim_create_autocmd("UIEnter", {
-        callback = function()
-          local function copy(lines)
-            local text = table.concat(lines, "\n")
-            local b64 = vim.base64.encode(text)
-            local seq = string.format("\027]52;c;%s\a", b64)
-            local tty = io.open("/dev/tty", "w")
-            if tty then
-              tty:write(seq)
-              tty:flush()
-              tty:close()
-            end
-          end
-
-          vim.g.clipboard = {
-            name = "OSC 52 TTY",
-            copy = {
-              ["+"] = copy,
-              ["*"] = copy,
-            },
-            paste = {
-              ["+"] = function() return { vim.fn.split(vim.fn.getreg(""), "\n"), vim.fn.getregtype("") } end,
-              ["*"] = function() return { vim.fn.split(vim.fn.getreg(""), "\n"), vim.fn.getregtype("") } end,
-            },
-          }
-        end,
-      })
+    luaConfigRC.osc52 = ''
+      if vim.env.SSH_TTY then
+        local osc52 = require("vim.ui.clipboard.osc52")
+        vim.g.clipboard = {
+          name = "OSC 52",
+          copy = { ["+"] = osc52.copy("+"), ["*"] = osc52.copy("*") },
+          paste = { ["+"] = osc52.paste("+"), ["*"] = osc52.paste("*") },
+        }
+      end
     '';
 
     utility = {
