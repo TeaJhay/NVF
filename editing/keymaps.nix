@@ -1,4 +1,8 @@
-{lib, ...}: let
+{
+  lib,
+  config,
+  ...
+}: let
   allModes = [
     "n"
     "i"
@@ -18,6 +22,7 @@
   mkAllBind = key: action: desc: mkBind allModes key action desc;
 in {
   vim = {
+    lsp.mappings.format = null;
     keymaps = [
       # Buffer Navigation
       (mkNBind "<M-w>" ":bdelete<CR>" "Close buffer")
@@ -55,13 +60,8 @@ in {
       (mkNBind "jj" ":J<CR>" "Open jujutsu")
       (mkNBind "j" "<nop>" "Disable j key")
       (mkNBind "<Esc>" ":noh<CR>" "Clear highlights/selection")
-      {
-        mode = "n";
-        key = "<A-Left>";
-        action = "ge";
-        silent = true;
-        desc = "Go to end of previous word";
-      }
+      (mkNBind "<A-Left>" "ge" "Go to end of previous word")
+      (mkNBind " <leader>lf" ''<cmd>lua require("conform").format({ async = true, lsp_format = "fallback" })<CR>'' "Format buffer")
     ];
     # disable nvim 11.0 quickfix <C-Q> binds
     luaConfigRC = {
